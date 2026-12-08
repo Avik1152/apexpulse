@@ -2,52 +2,99 @@
 .homeheadvideocontainer {
   position: relative;
   width: 100%;
-  height: 80vh; /* Adjust height as needed (e.g., 70vh, 100vh) */
-  margin-top: 75px; /* Pushes the video down below your fixed navbar */
+  height: clamp(420px, 78vh, 820px);
+  margin-top: 68px; /* Pushes the video down below your fixed navbar */
   overflow: hidden;
-  border-radius: 8px; /* Optional: adds rounded corners to the video container */
+  border-radius: 8px;
+  background-color: #0b1120;
+  box-sizing: border-box;
 }
 
 /* Make the video fill the container nicely */
 .homeheadvideocontainer video {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Ensures video covers the area without distortion */
+  object-fit: cover;
+  object-position: center;
   display: block;
 }
 
-/* Optional dark overlay to make the button pop out */
+/* Dark overlay so the button and any hero text pop out */
 .homeheadvideocontainer::after {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.3); /* Darkens the video slightly */
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 17, 32, 0.35),
+    rgba(11, 17, 32, 0.65)
+  );
   z-index: 1;
 }
 
 /* Center the button exactly in the middle of the video */
-.homeheadvideocontainer button {
+.explorebtn {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  padding: 0.85rem 2rem;
-  font-size: 1.1rem;
-  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-family: inherit;
   color: #ffffff;
-
-  background-color: #66a54c;
+  background-color: #4c6da5;
   border: 2px solid #ffffff;
   border-radius: 8px;
   cursor: pointer;
-  z-index: 2; /* Keeps the button above the overlay and video */
-  transition: all 0.3s ease;
+  z-index: 2;
+  white-space: nowrap;
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.2s ease;
+  box-sizing: border-box;
 }
 
-.homeheadvideocontainer button:hover {
+.explorebtn:hover {
   background-color: #003d82;
   border-color: #e2e8f0;
+}
+
+.explorebtn:active {
+  transform: translate(-50%, -50%) scale(0.97);
+}
+
+/* Tablet screens */
+@media screen and (max-width: 768px) {
+  .homeheadvideocontainer {
+    height: 55vh;
+    min-height: 340px;
+    margin-top: 64px;
+    border-radius: 6px;
+  }
+
+  .explorebtn {
+    padding: 0.75rem 1.65rem;
+    font-size: 0.98rem;
+  }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 540px) {
+  .homeheadvideocontainer {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    min-height: 240px;
+    max-height: 360px;
+    margin-top: 58px; /* Matches smaller mobile navbar height */
+    border-radius: 0;
+  }
+
+  .explorebtn {
+    padding: 0.65rem 1.35rem;
+    font-size: 0.9rem;
+    border-width: 1.5px;
+    border-radius: 6px;
+  }
 }
