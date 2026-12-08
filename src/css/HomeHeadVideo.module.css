@@ -1,0 +1,53 @@
+/* Container for the video and button overlay */
+.homeheadvideocontainer {
+  position: relative;
+  width: 100%;
+  height: 80vh; /* Adjust height as needed (e.g., 70vh, 100vh) */
+  margin-top: 75px; /* Pushes the video down below your fixed navbar */
+  overflow: hidden;
+  border-radius: 8px; /* Optional: adds rounded corners to the video container */
+}
+
+/* Make the video fill the container nicely */
+.homeheadvideocontainer video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures video covers the area without distortion */
+  display: block;
+}
+
+/* Optional dark overlay to make the button pop out */
+.homeheadvideocontainer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3); /* Darkens the video slightly */
+  z-index: 1;
+}
+
+/* Center the button exactly in the middle of the video */
+.homeheadvideocontainer button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0.85rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+
+  background-color: #66a54c;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 2; /* Keeps the button above the overlay and video */
+  transition: all 0.3s ease;
+}
+
+.homeheadvideocontainer button:hover {
+  background-color: #003d82;
+  border-color: #e2e8f0;
+}

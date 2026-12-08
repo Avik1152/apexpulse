@@ -1,0 +1,156 @@
+.faqSection {
+  padding: 3.5rem 1.5rem;
+  background-color: #0f172a;
+  color: #f8fafc;
+  box-sizing: border-box;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.faqContainer {
+  max-width: 820px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.faqHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.faqHeading {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.faqControls {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.controlBtn {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #38bdf8;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.controlBtn:hover:not(:disabled) {
+  background-color: #273549;
+  border-color: #38bdf8;
+}
+
+.controlBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.faqItem {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.open {
+  border-color: #38bdf8;
+}
+
+.faqTrigger {
+  width: 100%;
+  padding: 1.1rem 1.25rem;
+  background: transparent;
+  border: none;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.faqTrigger:hover .faqQuestion {
+  color: #38bdf8;
+}
+
+.faqQuestion {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  transition: color 0.2s ease;
+}
+
+.faqIcon {
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #38bdf8;
+}
+
+.faqPanel {
+  padding: 0 1.25rem 1.15rem;
+  border-top: 1px solid #334155;
+  box-sizing: border-box;
+}
+
+.faqAnswer {
+  margin: 0.9rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+}
+
+/* Mobile & Tablet screens */
+@media screen and (max-width: 600px) {
+  .faqSection {
+    padding: 2.5rem 1rem;
+  }
+
+  .faqHeader {
+    margin-bottom: 1.5rem;
+  }
+
+  .faqHeading {
+    font-size: 1.4rem;
+  }
+
+  .faqTrigger {
+    padding: 0.95rem 1rem;
+  }
+
+  .faqQuestion {
+    font-size: 0.92rem;
+  }
+
+  .faqPanel {
+    padding: 0 1rem 1rem;
+  }
+
+  .faqAnswer {
+    font-size: 0.88rem;
+  }
+}

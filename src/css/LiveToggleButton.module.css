@@ -1,0 +1,55 @@
+.liveBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.95rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-family: inherit;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.activeLive {
+  color: #4ade80;
+  background-color: rgba(74, 222, 128, 0.14);
+  border: 1px solid rgba(74, 222, 128, 0.45);
+}
+
+.activeLive .statusDot {
+  background-color: #4ade80;
+}
+
+.activeLive:hover {
+  background-color: rgba(74, 222, 128, 0.22);
+}
+
+.pausedLive {
+  color: #fbbf24;
+  background-color: rgba(251, 191, 36, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+}
+
+.pausedLive .statusDot {
+  background-color: #fbbf24;
+}
+
+.pausedLive:hover {
+  background-color: rgba(251, 191, 36, 0.22);
+}
+
+@media screen and (max-width: 540px) {
+  .liveBtn {
+    padding: 0.42rem 0.75rem;
+    font-size: 0.82rem;
+  }
+}

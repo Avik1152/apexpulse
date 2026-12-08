@@ -1,0 +1,27 @@
+.btnsignup {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 4px;
+  color: #0056b3;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.btnsignup:hover {
+  background-color: #e2e8f0;
+}
+
+@media screen and (max-width: 540px) {
+  .btnsignup {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.85rem;
+  }
+}

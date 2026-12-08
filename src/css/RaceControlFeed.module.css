@@ -1,0 +1,151 @@
+.feedCard {
+  background-color: #131c31;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 1.15rem;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  box-sizing: border-box;
+  font-variant-numeric: tabular-nums;
+}
+
+.feedHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.feedTitle {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.countBadge {
+  padding: 0.22rem 0.6rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.messageList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.messageItem {
+  padding: 0.75rem 0.85rem;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-left-width: 3px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-sizing: border-box;
+}
+
+.sevInfo {
+  border-left-color: #38bdf8;
+}
+
+.sevSuccess {
+  border-left-color: #4ade80;
+}
+
+.sevWarning {
+  border-left-color: #fbbf24;
+}
+
+.sevAlert {
+  border-left-color: #f87171;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tagGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.lapTag {
+  padding: 0.12rem 0.45rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  background-color: #1e293b;
+  border-radius: 4px;
+}
+
+.categoryTag {
+  padding: 0.12rem 0.45rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #38bdf8;
+  background-color: rgba(56, 189, 248, 0.12);
+  border-radius: 4px;
+}
+
+.sevWarning .categoryTag {
+  color: #fbbf24;
+  background-color: rgba(251, 191, 36, 0.14);
+}
+
+.sevAlert .categoryTag {
+  color: #f87171;
+  background-color: rgba(248, 113, 113, 0.14);
+}
+
+.sevSuccess .categoryTag {
+  color: #4ade80;
+  background-color: rgba(74, 222, 128, 0.14);
+}
+
+.timeStamp {
+  font-size: 0.74rem;
+  color: #94a3b8;
+}
+
+.messageText {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #e2e8f0;
+}
+
+/* Mobile screens */
+@media screen and (max-width: 540px) {
+  .feedCard {
+    padding: 0.9rem;
+  }
+
+  .messageItem {
+    padding: 0.65rem 0.75rem;
+  }
+
+  .messageText {
+    font-size: 0.82rem;
+  }
+}

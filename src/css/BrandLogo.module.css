@@ -1,0 +1,40 @@
+.logoWrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  user-select: none;
+}
+
+.logoIcon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.logoWrapper:hover .logoIcon {
+  transform: scale(1.05);
+}
+
+.brandText {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.brandAccent {
+  color: #38bdf8;
+}
+
+@media screen and (max-width: 540px) {
+  .logoIcon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .brandText {
+    font-size: 1.2rem;
+  }
+}

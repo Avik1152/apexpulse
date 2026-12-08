@@ -1,0 +1,23 @@
+.statBox {
+  padding: 0.7rem;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  box-sizing: border-box;
+}
+
+.statLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+}
+
+.statValue {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #f8fafc;
+}

@@ -1,0 +1,69 @@
+.featureSection {
+  padding: 3.5rem 1.5rem;
+  background-color: #0f172a;
+  color: #f8fafc;
+  box-sizing: border-box;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.featureHeader {
+  max-width: 1120px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.featureHeading {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.featureCard {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.featureBadge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 0.75rem;
+}
+
+.featureTitle {
+  margin: 0 0 0.6rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.featureDescription {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+@media screen and (max-width: 600px) {
+  .featureSection {
+    padding: 2.5rem 1rem;
+  }
+
+  .featureHeading {
+    font-size: 1.45rem;
+  }
+}

@@ -1,0 +1,97 @@
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.labelIcon {
+  display: inline-flex;
+  align-items: center;
+  color: #38bdf8;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.requiredMark {
+  color: #f87171;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.inputField {
+  width: 100%;
+  padding: 0.72rem 0.95rem;
+  background-color: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  color: #f8fafc;
+  font-size: 0.95rem;
+  outline: none;
+  box-sizing: border-box;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.passwordInput {
+  padding-right: 2.6rem;
+}
+
+.inputField:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+}
+
+.toggleButton {
+  position: absolute;
+  right: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 1.15rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.toggleButton:hover {
+  color: #38bdf8;
+}
+
+@media screen and (max-width: 480px) {
+  .label {
+    font-size: 0.82rem;
+  }
+
+  .inputField {
+    padding: 0.68rem 0.85rem;
+    font-size: 0.9rem;
+  }
+
+  .passwordInput {
+    padding-right: 2.4rem;
+  }
+}

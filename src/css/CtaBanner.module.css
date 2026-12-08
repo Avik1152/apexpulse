@@ -1,0 +1,66 @@
+.ctaSection {
+  padding: 3rem 1.5rem;
+  background-color: #111827;
+  box-sizing: border-box;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+}
+
+.ctaBox {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #1e293b;
+  border: 1px solid #38bdf8;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  box-sizing: border-box;
+}
+
+.ctaTextGroup {
+  max-width: 640px;
+}
+
+.ctaTitle {
+  margin: 0 0 0.4rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.ctaSubtitle {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.ctaButton:hover {
+  background-color: #7dd3fc;
+}
+
+@media screen and (max-width: 768px) {
+  .ctaBox {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem;
+  }
+
+  .ctaTitle {
+    font-size: 1.25rem;
+  }
+}

@@ -1,0 +1,62 @@
+.readoutTile {
+  padding: 0.8rem;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  box-sizing: border-box;
+}
+
+.readoutLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+}
+
+.readoutValueRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+
+.readoutValue {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.unitText {
+  font-size: 0.76rem;
+  color: #94a3b8;
+}
+
+.barTrack {
+  width: 100%;
+  height: 7px;
+  background-color: #0f172a;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.speedFill {
+  background-color: #38bdf8;
+}
+
+.rpmFill {
+  background-color: #c084fc;
+}
+
+@media screen and (max-width: 540px) {
+  .readoutValue {
+    font-size: 1.2rem;
+  }
+}

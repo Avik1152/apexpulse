@@ -1,0 +1,28 @@
+.btnlogin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 4px;
+  color: #ffffff;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.btnlogin:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+}
+
+@media screen and (max-width: 540px) {
+  .btnlogin {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.85rem;
+  }
+}

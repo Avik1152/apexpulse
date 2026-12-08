@@ -1,0 +1,78 @@
+/* Nav.module.css  */
+/* Navbar Container */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background: linear-gradient(
+    135deg,
+    #0056b3,
+    #003d82
+  ); /* Rich blue gradient */
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000; /* Ensures navbar stays on top of other content */
+}
+
+/* Site Name / Logo */
+.navbrand a {
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Right Side Buttons Container */
+.navbuttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Common Button Styles */
+.btn {
+  text-decoration: none;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+/* Login Button */
+.btnlogin {
+  color: #ffffff;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.btnlogin:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+}
+
+/* Sign Up Button */
+.btnsignup {
+  color: #0056b3;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.btnsignup:hover {
+  background-color: #e2e8f0;
+}
+
+/* Dummy Content Styling (for demonstration) */
+.content {
+  padding: 120px 2rem 2rem 2rem; /* Top padding prevents content from hiding under the fixed navbar */
+  max-width: 800px;
+  margin: 0 auto;
+}

@@ -1,0 +1,30 @@
+.resetBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.48rem 0.95rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: #e2e8f0;
+  background-color: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.resetBtn:hover {
+  color: #ffffff;
+  background-color: #334155;
+  border-color: #38bdf8;
+}
+
+@media screen and (max-width: 540px) {
+  .resetBtn {
+    padding: 0.42rem 0.75rem;
+    font-size: 0.82rem;
+  }
+}

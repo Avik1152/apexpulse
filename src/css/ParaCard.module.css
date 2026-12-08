@@ -1,0 +1,107 @@
+.paracardcontainer {
+  background: linear-gradient(145deg, #131c31, #1e293b);
+  border-radius: 10px;
+  padding: 2rem 2.25rem;
+  margin: 2rem auto;
+  max-width: 820px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  border: 1px solid #334155;
+  text-align: center;
+  box-sizing: border-box;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.paracardcontainer:hover {
+  transform: translateY(-4px);
+  border-color: #38bdf8;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Card Title */
+.paracardtitle {
+  margin: 0 0 0.85rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #38bdf8;
+  letter-spacing: -0.4px;
+  line-height: 1.25;
+}
+
+/* Card Paragraph */
+.paracardtext {
+  margin: 0 auto 1.65rem;
+  max-width: 660px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+}
+
+/* Card Action Button */
+.paracardbutton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.75rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  font-family: inherit;
+  color: #0f172a;
+  background-color: #38bdf8;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.12s ease;
+  box-sizing: border-box;
+}
+
+.paracardbutton:hover {
+  background-color: #7dd3fc;
+}
+
+.paracardbutton:active {
+  transform: scale(0.98);
+}
+
+/* Tablet screens */
+@media screen and (max-width: 768px) {
+  .paracardcontainer {
+    margin: 1.5rem 1rem;
+    padding: 1.65rem 1.5rem;
+  }
+
+  .paracardtitle {
+    font-size: 1.5rem;
+  }
+
+  .paracardtext {
+    font-size: 0.98rem;
+  }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 480px) {
+  .paracardcontainer {
+    margin: 1.25rem 0.75rem;
+    padding: 1.35rem 1.15rem;
+  }
+
+  .paracardtitle {
+    font-size: 1.3rem;
+  }
+
+  .paracardtext {
+    font-size: 0.92rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .paracardbutton {
+    width: 100%;
+    padding: 0.7rem 1.25rem;
+  }
+}
